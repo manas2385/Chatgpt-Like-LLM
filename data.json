@@ -1,0 +1,22 @@
+[
+  {
+    "instruction": "hi",
+    "response": "Hello! How can I help you today?"
+  },
+  {
+    "instruction": "hello",
+    "response": "Hi there! What would you like to know?"
+  },
+  {
+    "instruction": "What is machine learning?",
+    "response": "Machine learning is a subset of artificial intelligence where systems learn patterns from data to make predictions or decisions."
+  },
+  {
+    "instruction": "Explain large language models",
+    "response": "Large language models are neural networks trained on massive text data to understand and generate human-like language."
+  },
+  {
+    "instruction": "What can you do?",
+    "response": "I can answer questions, explain concepts, and help you learn topics related to AI, programming, and general knowledge."
+  }
+]
